@@ -44,7 +44,8 @@ Sistem ini merekomendasikan artikel berita berbahasa Indonesia yang relevan berd
 | **Latent Semantic Embeddings SVD-32 (Lanjutan)** | 100.0% | 100.0% | 100.0% | 0.2775 |
 
 ## 5. Identitas Kelompok
-* **Anggota 1:** [Nama Anggota 1] — [NIM Anggota 1]
-* **Anggota 2:** [Nama Anggota 2] — [NIM Anggota 2]
-* **Anggota 3:** [Nama Anggota 3] — [NIM Anggota 3]
-* **Dosen Pengampu:** [Nama Dosen Pengampu]
+* **Anggota 1:** [Nama Anggota 1] — [Alifka Adelia Simbala (23210078)]
+* **Anggota 2:** [Nama Anggota 2] — [Intan Nirmalasari Toding (23210083)]
+* **Anggota 3:** [Nama Anggota 3] — [Mei Nurani Malau (23210042)]
+* **Anggota 4:** [Nama Anggota 3] — [Marshanda Sri Amelia br. Sirait (23210040)]
+
